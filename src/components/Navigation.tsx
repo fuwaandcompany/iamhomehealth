@@ -83,7 +83,7 @@ export default function Navigation({ currentSection }: NavigationProps) {
                 className="flex items-center space-x-2"
               >
                 <Image
-                  src="/iamlogo.png"
+                  src="/images/iamlogo.png"
                   alt="IAM Home Health Logo"
                   width={40}
                   height={40}

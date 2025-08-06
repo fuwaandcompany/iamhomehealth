@@ -9,9 +9,9 @@ export const metadata: Metadata = {
   description: "Licensed home health care services (RSA-02989) providing compassionate and personalized care for your loved ones in Maryland.",
   keywords: "home health, healthcare, nursing, elderly care, home care services, RSA license, Maryland home health",
   icons: {
-    icon: '/iamlogo.png',
-    shortcut: '/iamlogo.png',
-    apple: '/iamlogo.png',
+    icon: '/images/iamlogo.png',
+    shortcut: '/images/iamlogo.png',
+    apple: '/images/iamlogo.png',
   },
   openGraph: {
     title: "IAM Home Health Care Services LLC - Licensed Home Health Care",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: '/iamlogo.png',
+        url: '/images/iamlogo.png',
         width: 512,
         height: 512,
         alt: 'IAM Home Health Care Services Logo',

@@ -19,7 +19,7 @@ export default function Footer() {
           <div className="space-y-4">
             <div className="flex items-center space-x-3">
               <Image
-                src="/iamlogo.png"
+                src="/images/iamlogo.png"
                 alt="IAM Home Health Logo"
                 width={48}
                 height={48}

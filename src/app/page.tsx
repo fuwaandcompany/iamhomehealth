@@ -52,6 +52,18 @@ export default function Home() {
         
         <div className="relative z-10 text-center px-4 max-w-5xl mx-auto text-white">
           <div className="space-y-6">
+            {/* Prominent Logo */}
+            <div className="flex justify-center mb-6">
+              <div className="bg-white/10 backdrop-blur-md rounded-full p-6 shadow-2xl">
+                <Image
+                  src="/images/iamlogo.png"
+                  alt="IAM Home Health Logo"
+                  width={120}
+                  height={120}
+                  className="w-24 h-24 md:w-32 md:h-32 lg:w-36 lg:h-36"
+                />
+              </div>
+            </div>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight drop-shadow-lg">
               IAM Home Health Care Services LLC
             </h1>
