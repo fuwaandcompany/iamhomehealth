@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import Image from 'next/image';
 
 interface NavigationProps {
   currentSection?: string;
@@ -79,11 +80,20 @@ export default function Navigation({ currentSection }: NavigationProps) {
             <div className="flex-shrink-0">
               <button
                 onClick={() => scrollToSection('#hero')}
-                className={`text-xl font-bold transition-colors ${
-                  isScrolled ? 'text-blue-600' : 'text-white'
-                }`}
+                className="flex items-center space-x-2"
               >
-                IAM Home Health
+                <Image
+                  src="/iamlogo.png"
+                  alt="IAM Home Health Logo"
+                  width={40}
+                  height={40}
+                  className="w-10 h-10"
+                />
+                <span className={`text-xl font-bold transition-colors ${
+                  isScrolled ? 'text-blue-600' : 'text-white'
+                }`}>
+                  IAM Home Health
+                </span>
               </button>
             </div>
 

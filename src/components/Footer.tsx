@@ -1,3 +1,5 @@
+import Image from 'next/image';
+
 export default function Footer() {
   const currentYear = new Date().getFullYear();
 
@@ -15,7 +17,16 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Company Info */}
           <div className="space-y-4">
-            <h3 className="text-xl font-bold">IAM Home Health Care Services</h3>
+            <div className="flex items-center space-x-3">
+              <Image
+                src="/iamlogo.png"
+                alt="IAM Home Health Logo"
+                width={48}
+                height={48}
+                className="w-12 h-12"
+              />
+              <h3 className="text-xl font-bold">IAM Home Health Care Services</h3>
+            </div>
             <p className="text-gray-400 leading-relaxed">
               Providing compassionate, professional healthcare services in the comfort of your own home.
             </p>
