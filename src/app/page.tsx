@@ -245,6 +245,32 @@ export default function Home() {
       {/* FAQ Section */}
       <FAQSection />
 
+      {/* Non-Medical Services Section */}
+      <Section
+        id="non-medical-services"
+        title="Our Non-Medical Services"
+        subtitle="We also provide Staffing and Janitorial Services"
+        background="white"
+        containerClassName="max-w-6xl"
+      >
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div className="space-y-6">
+            <div className="prose prose-lg">
+              <p className="text-gray-600 leading-relaxed">
+                We provide Staffing for private companies office, counties, State, & Federal government contracts.
+              </p>
+            </div>
+          </div>
+          <div className="space-y-6">
+            <div className="prose prose-lg">
+              <p className="text-gray-600 leading-relaxed">
+                We provide Janitorial Services for private companies office, counties, State, & Federal government contracts.
+              </p>
+            </div>
+          </div>
+        </div>
+      </Section>
+
       {/* Contact Section */}
       <Section
         id="contact"

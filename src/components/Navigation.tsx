@@ -26,7 +26,7 @@ export default function Navigation({ currentSection }: NavigationProps) {
   // Handle section detection
   useEffect(() => {
     const handleSectionDetection = () => {
-      const sections = ['home', 'services', 'about', 'insurance', 'service-area', 'faq', 'contact'];
+      const sections = ['home', 'services', 'non-medical-services', 'about', 'insurance', 'service-area', 'faq', 'contact'];
       const scrollPosition = window.scrollY + 100;
 
       for (const section of sections) {

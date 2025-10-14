@@ -45,6 +45,7 @@ export default function Breadcrumb({ items, className = '' }: BreadcrumbProps) {
     { label: 'Home', href: '#hero' },
     { 
       label: currentSection === 'services' ? 'Our Services' :
+             currentSection === 'non-medical-services' ? 'Our Non-Medical Services' :
              currentSection === 'about' ? 'About Us' :
              currentSection === 'contact' ? 'Contact Us' : 'Home',
       href: `#${currentSection === 'home' ? 'hero' : currentSection}`,
