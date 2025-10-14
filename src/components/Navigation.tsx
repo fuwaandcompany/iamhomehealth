@@ -48,6 +48,7 @@ export default function Navigation({ currentSection }: NavigationProps) {
   const navigationItems = [
     { id: 'home', label: 'Home', href: '#hero' },
     { id: 'services', label: 'Services', href: '#services' },
+    { id: 'non-medical-services', label: 'Non-Medical Services', href: '#non-medical-services' },
     { id: 'about', label: 'About Us', href: '#about' },
     { id: 'insurance', label: 'Insurance', href: '#insurance' },
     { id: 'service-area', label: 'Service Area', href: '#service-area' },

@@ -74,7 +74,7 @@ export default function Footer() {
                   onClick={() => scrollToSection('#non-medical-services')}
                   className="text-gray-400 hover:text-white transition-colors"
                 >
-                  Services
+                  Non-Medical Services
                 </button>
               </li>
               <li>
