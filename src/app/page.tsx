@@ -10,6 +10,8 @@ import Footer from "@/components/Footer";
 import InsuranceProvidersSection from "@/components/InsuranceProvidersSection";
 import ServiceAreaSection from "@/components/ServiceAreaSection";
 import FAQSection from "@/components/FAQSection";
+import StaffSection from "@/components/StaffSection";
+import TestimonialsSection from "@/components/TestimonialsSection";
 
 export default function Home() {
   const scrollToSection = (href: string) => {
@@ -34,6 +36,7 @@ export default function Home() {
             loop
             muted
             playsInline
+            poster="/images/hero-bg-fallback.jpg"
             className="w-full h-full object-cover"
             style={{ filter: 'brightness(0.4)' }}
           >
@@ -239,8 +242,14 @@ export default function Home() {
       {/* Insurance Providers Section */}
       <InsuranceProvidersSection />
 
+      {/* Staff Section */}
+      <StaffSection />
+
       {/* Service Area Section */}
       <ServiceAreaSection />
+
+      {/* Testimonials Section */}
+      <TestimonialsSection />
 
       {/* FAQ Section */}
       <FAQSection />

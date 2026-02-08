@@ -93,11 +93,18 @@ export default function ContactForm() {
       
       {/* Status Message */}
       {status.type !== 'idle' && (
-        <div className={`p-4 rounded-lg ${
-          status.type === 'success' ? 'bg-green-50 text-green-800 border border-green-200' :
-          status.type === 'error' ? 'bg-red-50 text-red-800 border border-red-200' :
-          'bg-blue-50 text-blue-800 border border-blue-200'
-        }`}>
+        <div
+          role="status"
+          aria-live="polite"
+          aria-atomic="true"
+          className={`p-4 rounded-lg ${
+            status.type === 'success'
+              ? 'bg-green-50 text-green-800 border border-green-200'
+              : status.type === 'error'
+              ? 'bg-red-50 text-red-800 border border-red-200'
+              : 'bg-blue-50 text-blue-800 border border-blue-200'
+          }`}
+        >
           {status.type === 'loading' && (
             <div className="flex items-center gap-2">
               <div className="animate-spin rounded-full h-4 w-4 border-b-2 border-blue-600"></div>
@@ -108,8 +115,8 @@ export default function ContactForm() {
         </div>
       )}
 
-      <div>
-        <label className="block font-semibold mb-2">I am a:</label>
+      <fieldset className="space-y-2">
+        <legend className="block font-semibold">I am a:</legend>
         <div className="flex flex-wrap gap-4">
           <label className="flex items-center gap-2">
             <input 
@@ -157,7 +164,7 @@ export default function ContactForm() {
             Other
           </label>
         </div>
-      </div>
+      </fieldset>
       
       <div>
         <input

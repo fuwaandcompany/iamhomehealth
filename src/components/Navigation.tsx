@@ -26,7 +26,7 @@ export default function Navigation({ currentSection }: NavigationProps) {
   // Handle section detection
   useEffect(() => {
     const handleSectionDetection = () => {
-      const sections = ['home', 'services', 'non-medical-services', 'about', 'insurance', 'service-area', 'faq', 'contact'];
+      const sections = ['home', 'services', 'non-medical-services', 'about', 'staff', 'insurance', 'service-area', 'testimonials', 'faq', 'contact'];
       const scrollPosition = window.scrollY + 100;
 
       for (const section of sections) {
@@ -50,8 +50,10 @@ export default function Navigation({ currentSection }: NavigationProps) {
     { id: 'services', label: 'Services', href: '#services' },
     { id: 'non-medical-services', label: 'Non-Medical Services', href: '#non-medical-services' },
     { id: 'about', label: 'About Us', href: '#about' },
+    { id: 'staff', label: 'Our Team', href: '#staff' },
     { id: 'insurance', label: 'Insurance', href: '#insurance' },
     { id: 'service-area', label: 'Service Area', href: '#service-area' },
+    { id: 'testimonials', label: 'Testimonials', href: '#testimonials' },
     { id: 'faq', label: 'FAQ', href: '#faq' },
     { id: 'contact', label: 'Contact', href: '#contact' },
   ];

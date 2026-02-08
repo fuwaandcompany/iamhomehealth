@@ -15,10 +15,22 @@ interface BreadcrumbProps {
 
 export default function Breadcrumb({ items, className = '' }: BreadcrumbProps) {
   const [currentSection, setCurrentSection] = useState('home');
+  const sectionLabels: Record<string, string> = {
+    home: 'Home',
+    services: 'Our Services',
+    'non-medical-services': 'Non-Medical Services',
+    about: 'About Us',
+    staff: 'Our Team',
+    insurance: 'Insurance Partners',
+    'service-area': 'Service Area',
+    testimonials: 'Testimonials',
+    faq: 'Frequently Asked Questions',
+    contact: 'Contact Us',
+  };
 
   useEffect(() => {
     const handleSectionDetection = () => {
-      const sections = ['home', 'services', 'about', 'contact'];
+      const sections = ['home', 'services', 'non-medical-services', 'about', 'staff', 'insurance', 'service-area', 'testimonials', 'faq', 'contact'];
       const scrollPosition = window.scrollY + 200;
 
       for (const section of sections) {
@@ -43,14 +55,11 @@ export default function Breadcrumb({ items, className = '' }: BreadcrumbProps) {
   // Auto-generate breadcrumbs based on current section if not provided
   const breadcrumbItems = items || [
     { label: 'Home', href: '#hero' },
-    { 
-      label: currentSection === 'services' ? 'Our Services' :
-             currentSection === 'non-medical-services' ? 'Our Non-Medical Services' :
-             currentSection === 'about' ? 'About Us' :
-             currentSection === 'contact' ? 'Contact Us' : 'Home',
+    {
+      label: sectionLabels[currentSection] || 'Home',
       href: `#${currentSection === 'home' ? 'hero' : currentSection}`,
-      active: true
-    }
+      active: true,
+    },
   ];
 
   const scrollToSection = (href: string) => {
